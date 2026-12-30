@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="256" rx="112" fill="url(#shine)"/>
+  <!-- Minimal open book + hub mark -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M256 170 C216 142 162 138 122 154 L122 336 C162 320 216 324 256 352"/>
+    <path d="M256 170 C296 142 350 138 390 154 L390 336 C350 320 296 324 256 352"/>
+    <line x1="256" y1="170" x2="256" y2="352"/>
+  </g>
+  <circle cx="256" cy="112" r="22" fill="#FFFFFF"/>
+  <path d="M174 226 H220 M174 274 H212 M292 226 H338 M300 274 H338" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" opacity="0.88"/>
+</svg>
